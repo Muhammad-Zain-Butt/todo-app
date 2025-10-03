@@ -1,11 +1,6 @@
-const express = require("express");
-const PORT = 8000;
+const app = require("./app")
 
-//initialize app
-const app = express();
-
-//ejs engine
-app.set("view engine","ejs");
+const PORT = process.env.PORT || 8000;
 
 //listen server 
 app.listen(PORT, () => {
